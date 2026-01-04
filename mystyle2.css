@@ -1,0 +1,46 @@
+table{
+         
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 8px;
+            margin: auto;
+            width: 180px;
+    }
+    td {
+        border: 2px solid black;
+         border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 8px;
+            margin: auto;
+            width: 180px;
+    }
+    th{
+        border: 2px solid black;
+         border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            padding: 8px;
+            margin: auto;
+            width: 180px;
+    } 
+    img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%; /* عشان تبقى دايرة */
+        }
+        input[type="text"], input[type="password"]  {
+            font: 1em sans-serif;
+            font-size: large;
+        background-color:antiquewhite;
+        }
+        
+    
+    td input[type="submit"] {
+color: rgb(10, 10, 10);
+font-size: larger;
+cursor: pointer;
+    } 
+
+    

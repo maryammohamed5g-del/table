@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                //اخفاء واظهار
+              //  $("p").toggle("fast");
+             // $("p").fadeIn()
+             //$("p").fadeOut(2000)
+             //$("p").fadeToggle()
+             
+                $("#box").animate({
+                    "left":"+=300px",
+                    "opacity":"0.5",
+                    "width": "400px",
+                    "height":"400px",
+
+                })
+
+
+
+            })
+            $("#btnback").click(function(){
+            $("#box").animate({
+                "left":"-=300px",
+                "opacity": "1",
+            })
+            })
+        })
+
+
+    </script>
+
+
+
+
+
+
+
+
+</head>
+<body>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Error saepe aliquid itaque voluptatem iste dolorem consequuntur incidunt sit veniam beatae? Dolorem ullam aliquid debitis voluptate distinctio blanditiis. Ex, dolore consequuntur.</p>
+  <button id="btn">sent</button>  
+  <button id="btnback">back</button>  
+
+
+  <div id="box" style="width: 100px;height: 100px;border-radius: 50px; background-color: brown; position: relative;"></div>
+</body>
+</html>

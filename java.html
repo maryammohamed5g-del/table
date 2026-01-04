@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java</title>
+    <!--  -->
+    <script>
+        document.write("بسم الله ");
+        let s;
+        s = "welcome" ;
+        let name;
+        name = "mariem";
+        let x= 25;
+        let y = "35";
+        let result= x+ parseInt(y);
+
+
+
+
+        document.write( "<hr><h1>" + s +" " + name + "</h1>");
+        document.write( "<hr><h1>" + result + "</h1>");
+
+        document.write("<hr>");
+
+        let myname = "mariem";
+        if (myname=="mariem") {
+        document.write("welcome Mariem");} 
+        else if(myname=="ahmed"){
+            document.write("welcome ahmed");
+        }
+        else{
+        document.write(" you are not sign" + myname);} 
+        document.write("<hr>");
+            let a= 25;
+            let b= 5;
+            if(a>b){
+                console.log("a/b=" + a/b);
+            }
+            if(a>b && myname=="mariem"){
+               document.write("welcome maiem and a>b") 
+            }
+        document.write("<hr>");
+            if(a>b || myname=="mariem"){
+               document.write("welcome maiem or a>b") 
+            }
+        document.write("<hr>");
+        //جمل التكرار
+        for(i=0;i<10;i++){
+            document.write("<br>i="+i)
+        }
+        let myarrey= new Array(5)
+        myarrey[0]="Mariem";
+        myarrey[1]="25";
+        myarrey[2]="hello";
+        myarrey[3]=5;
+        myarrey[4]=26;
+
+       let myarrey2 = [1,"ksa",22,8,"ali"]
+
+       let myarrey3 =new Array(1,5,5,8,"oo");
+       document.write("<hr>");
+       document.write(myarrey2.length);
+       document.write("<br>");
+       document.write(myarrey3[4]);
+       document.write("<hr>");
+
+
+        for(i=0;i<myarrey3.length;i++){
+            document.write("<br>"+myarrey[i])
+        }
+       document.write("<hr>");
+// function
+function ShowMessage()
+{
+    let yourName = prompt("please write your name","for example");
+    alert("welcome ms"+" " +yourName);
+}
+function showName(){
+    let name= document.getElementById("name").value;
+    alert("your name is"+" "+ name);
+}
+
+
+function changeColor(){
+    let selectColor = document.getElementById("selectBox").value;
+    let box= document.getElementById("box");
+    box.style.backgroundColor= selectColor;
+}
+
+
+
+
+            
+        
+        
+
+
+        
+
+        
+    
+        
+
+
+
+
+    </script>
+    <!-- <script src="java.js"></script> -->
+
+    </head>
+
+    <body onload="ShowMessage()">
+        <button onclick="ShowMessage()">yourName</button>
+        <div>
+            <input type="text" name="" id="name">
+        </div>
+        <button onclick="showName()">sent</button>
+  <br>
+  
+        <div id= "box" style="width: 100px; height: 100px;background-color: brown;">
+
+        </div>
+<select onchange ="changeColor()" name="" id="selectBox">
+    
+    <option value="brown">brown</option>
+    <option value="red">red</option>
+    <option value="orange">orange</option>
+    <option value="aqua">aqua</option>
+    <option value="blue">blue</option>
+
+</select>
+
+
+</body>
+</html>
